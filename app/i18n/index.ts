@@ -54,11 +54,13 @@ export function translate(
   vars?: Record<string, string | number>,
 ): string {
   const lookup = (messages: Messages): unknown =>
-    key.split(".").reduce<unknown>(
-      (node, part) =>
-        node && typeof node === "object" ? (node as Record<string, unknown>)[part] : undefined,
-      messages,
-    );
+    key
+      .split(".")
+      .reduce<unknown>(
+        (node, part) =>
+          node && typeof node === "object" ? (node as Record<string, unknown>)[part] : undefined,
+        messages,
+      );
   let value = lookup(dictionaries[locale]);
   if (typeof value !== "string") value = lookup(dictionaries[DEFAULT_LOCALE]);
   if (typeof value !== "string") return key;

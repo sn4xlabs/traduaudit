@@ -5,3 +5,8 @@ node_modules
 prisma
 public
 .shopify
+CHANGELOG.md
+.cursor
+.gemini
+.mcp.json
+pnpm-workspace.yaml

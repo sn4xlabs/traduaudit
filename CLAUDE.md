@@ -12,17 +12,20 @@ Una app pública de Shopify (embebida en el admin) que **audita y repara las tra
 NO es otra app de traducción: convive con Translate & Adapt, Weglot, LangShop, Transcy, etc.
 
 Problema que resolvemos (sacado de reseñas reales de comerciantes):
+
 - Tienen que revisar a mano, recurso a recurso, para encontrar traducciones que faltan o fallan.
 - Cuando cambian el texto original, la traducción se queda desactualizada y nadie avisa.
 - Los glosarios (nombres de marca, términos que no se traducen) no se respetan.
 - No saben qué porcentaje de su tienda está realmente traducido por idioma.
 
 Propuesta de valor en una frase:
+
 > "Encuentra en 1 minuto todo lo que está mal traducido en tu tienda y arréglalo con un clic."
 
 ## 2. Funcionalidades (por prioridad)
 
 ### MVP (fase 1–4) — lo mínimo para publicar
+
 1. **Escaneo**: recorrer los recursos traducibles de la tienda para cada idioma publicado.
    - Recursos del MVP: PRODUCT, COLLECTION, ONLINE_STORE_PAGE, ONLINE_STORE_ARTICLE, MENU/LINK, METAFIELD (los de productos).
 2. **Detección** por cada campo y idioma:
@@ -40,10 +43,11 @@ Propuesta de valor en una frase:
    - Free: escaneo y panel, hasta 50 productos, sin arreglos con IA.
    - Basic (≈9 $/mes): sin límite de productos, 200 arreglos IA/mes.
    - Pro (≈19 $/mes): escaneo automático semanal + email de resumen, 1.000 arreglos IA/mes.
-   (Precios ajustables; déjalos en configuración, no en el código.)
+     (Precios ajustables; déjalos en configuración, no en el código.)
 7. **Cumplimiento obligatorio de la App Store**: webhooks GDPR (`customers/data_request`, `customers/redact`, `shop/redact`), `app/uninstalled` (borrar datos de la tienda), y uso mínimo de scopes.
 
 ### Después del MVP (no empezar hasta que yo lo apruebe)
+
 - Escaneo programado y email semanal.
 - Exportar informe CSV.
 - Soporte de traducciones específicas por mercado (Markets).
@@ -98,6 +102,7 @@ si la fase lo indica.
 ## 6. PROGRESS.md (créalo si no existe y mantenlo al día)
 
 Estructura:
+
 ```
 # Progreso
 ## Fase actual

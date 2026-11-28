@@ -66,7 +66,10 @@ describe("diccionarios", () => {
     Object.entries(obj).flatMap(([k, v]) =>
       typeof v === "object" ? entries(v, `${prefix}${k}.`) : [[`${prefix}${k}`, String(v)]],
     );
-  const keys = (obj: object) => entries(obj).map(([k]) => k).sort();
+  const keys = (obj: object) =>
+    entries(obj)
+      .map(([k]) => k)
+      .sort();
 
   it("es y ca tienen las mismas claves que en", () => {
     expect(keys(es)).toEqual(keys(en));
