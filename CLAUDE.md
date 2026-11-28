@@ -69,7 +69,7 @@ Propuesta de valor en una frase:
   - Prompt de traducción: conservar HTML exacto, aplicar glosario, no inventar contenido, devolver solo el texto traducido.
   - Contar uso por tienda y bloquear al superar el límite del plan.
   - **Antes de llamar a la API real, implementa un modo `AI_MOCK=true`** para desarrollar y testear sin gastar.
-- Scopes mínimos: `read_products`, `read_translations`, `write_translations`, `read_locales`, `read_online_store_pages`, `read_content`. Añadir otros solo si son imprescindibles y explicar por qué en PROGRESS.md.
+- Scopes mínimos: `read_products`, `read_translations`, `write_translations`, `read_locales`, `read_online_store_pages` (`read_content` se descartó: es alternativo a `read_online_store_pages`; decisión del propietario, 2026-11-28). Añadir otros solo si son imprescindibles y explicar por qué en PROGRESS.md.
 - Hosting producción: Fly.io o Render (contenedor Docker) + Postgres gestionado. Prepara `Dockerfile` y documentación de despliegue, pero **no despliegues tú**.
 
 ## 4. Fases de trabajo

@@ -32,6 +32,7 @@ Fase 0 — Esqueleto: **terminada, PARADA para revisión del propietario.**
 
 ## Decisiones tomadas
 
+- **Scopes**: quitado `read_content`, que es alternativo a `read_online_store_pages` (decisión del propietario, 2026-11-28).
 - **i18n propio, sin librería** (unas 60 líneas en `app/i18n/`): el MVP solo necesita textos con variables. Si hacen falta plurales complejos, se puede migrar a i18next sin cambiar las claves.
 - **Idioma de la interfaz** = idioma del admin del usuario: parámetro `locale` que Shopify añade a la URL de la app embebida, si no `Accept-Language`, y si no inglés.
 - **Tests de Vitest** con una configuración separada de la de Vite, para no cargar el servidor de Shopify.
@@ -41,7 +42,6 @@ Fase 0 — Esqueleto: **terminada, PARADA para revisión del propietario.**
 
 ## Decisiones pendientes (para el propietario)
 
-- **`read_content` y `read_online_store_pages` son alternativos**: según shopify.dev, para páginas, blogs y artículos basta con uno de los dos. He dejado los dos porque los pide CLAUDE.md. Recomiendo quedarse solo con `read_online_store_pages`, que es más restringido, para cumplir lo de "scopes mínimos". ¿Lo quito?
 - Precios y textos legales: sin cambios, se verán en las Fases 7 y 8.
 
 ## Bloqueos

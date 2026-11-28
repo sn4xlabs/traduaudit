@@ -8,7 +8,7 @@ embedded = true
 [access_scopes]
 # Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
 # Scopes mínimos del MVP (ver CLAUDE.md §3 y PROGRESS.md).
-scopes = "read_products,read_translations,write_translations,read_locales,read_online_store_pages,read_content"
+scopes = "read_products,read_translations,write_translations,read_locales,read_online_store_pages"
 
 [webhooks]
 api_version = "2027-01"
